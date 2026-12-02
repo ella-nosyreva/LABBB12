@@ -26,7 +26,7 @@
 
 ## Блок-схема
 
-
+<img width="371" height="1255" alt="блоксхема12" src="https://github.com/user-attachments/assets/f71a9309-e006-45f4-a06c-957635988f4c" />
 
 Исходник схемы для draw.io: [Shema.drawio](Shema.drawio)
 
