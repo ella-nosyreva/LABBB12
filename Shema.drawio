@@ -1,1 +1,154 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="comp_file_flowchart" name="Блок-схема">
+    <mxGraphModel dx="1280" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
 
+        <mxCell id="m_start" value="Начало (main)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="315" y="20" width="190" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_init" value="Объявление c1, c2, c3, found = 0, success; setlocale(LC_ALL, &quot;RUS&quot;); Вывод заголовка" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="235" y="82" width="350" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_in1" value="Ввод записи 1 (name, ram, has_dvd; frequency = get_double(), price = get_double()); Очистка буфера до '\n'" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="200" y="162" width="420" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_in23" value="Аналогичный ввод данных для записи 2 (c2) и записи 3 (c3)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="235" y="246" width="350" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_all" value="Вывод всех записей: print_computer(c1), print_computer(c2), print_computer(c3)" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="220" y="320" width="380" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_filt" value="Фильтрация по ОЗУ &gt; MIN_RAM: print_computers_above_10 для c1, c2, c3" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="230" y="394" width="360" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_zero" value="found == 0" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="325" y="468" width="170" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_no_found" value="Вывод: Записей с ОЗУ более MIN_RAM не найдено" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="215" y="544" width="390" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_save" value="success = writefile(c1, &quot;w&quot;); если success: writefile(c2, &quot;a&quot;); если success: writefile(c3, &quot;a&quot;)" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="245" y="612" width="330" height="62" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_succ" value="success != 0" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="325" y="694" width="170" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_ok" value="Вывод: Данные успешно записаны в FILENAME" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="80" y="772" width="300" height="48" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_err" value="Вывод: Ошибка при записи в файл" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="440" y="772" width="280" height="48" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_end" value="Конец (return 0)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="315" y="845" width="190" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gd_start" value="Начало get_double()" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="305" y="920" width="210" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gd_read" value="Чтение строки buf (scanf &quot; %49s&quot;)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="255" y="982" width="310" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gd_loop" value="i = 0; buf[i] != '\0'; i++" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="285" y="1048" width="250" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gd_rep" value="buf[i] == ',' -&gt; buf[i] = '.'" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="295" y="1128" width="230" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gd_ret" value="Возврат atof(buf)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="315" y="1192" width="190" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pc_start" value="Начало print_computers_above_10(c, index, *found)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1268" width="370" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pc_cond" value="c.ram &gt; MIN_RAM" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="315" y="1330" width="190" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pc_do" value="Вывод номера index; print_computer(c); (*found)++" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="275" y="1406" width="270" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pc_end" value="Конец print_computers_above_10" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="275" y="1478" width="270" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf_start" value="Начало writefile(c, mode)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="295" y="1555" width="230" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf_open" value="out = fopen(FILENAME, mode)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="275" y="1617" width="270" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf_null" value="out == NULL" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="325" y="1681" width="170" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf_ret0" value="Возврат 0" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="545" y="1688" width="140" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf_write" value="fprintf полей через &quot; ; &quot;; fclose(out)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="265" y="1757" width="290" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf_ret1" value="Возврат 1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1827" width="140" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" edge="1" parent="1" source="m_start" target="m_init"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="m_init" target="m_in1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="m_in1" target="m_in23"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="m_in23" target="m_all"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="m_all" target="m_filt"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="m_filt" target="m_zero"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" value="Да" edge="1" parent="1" source="m_zero" target="m_no_found"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="m_no_found" target="m_save"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" value="Нет" edge="1" parent="1" source="m_zero" target="m_save"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="635" y="496" /><mxPoint x="635" y="600" /><mxPoint x="410" y="600" /></Array></mxGeometry></mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="m_save" target="m_succ"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" value="Да" edge="1" parent="1" source="m_succ" target="m_ok"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="230" y="722" /></Array></mxGeometry></mxCell>
+        <mxCell id="e12" value="Нет" edge="1" parent="1" source="m_succ" target="m_err"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="580" y="722" /></Array></mxGeometry></mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="m_ok" target="m_end"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="230" y="866" /></Array></mxGeometry></mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="m_err" target="m_end"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="580" y="866" /></Array></mxGeometry></mxCell>
+
+        <mxCell id="e15" edge="1" parent="1" source="gd_start" target="gd_read"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="gd_read" target="gd_loop"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e17" value="Да" edge="1" parent="1" source="gd_loop" target="gd_rep"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="gd_rep" target="gd_loop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="210" y="1150" /><mxPoint x="210" y="1078" /></Array></mxGeometry></mxCell>
+        <mxCell id="e19" value="Нет" edge="1" parent="1" source="gd_loop" target="gd_ret"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="575" y="1078" /><mxPoint x="575" y="1182" /><mxPoint x="410" y="1182" /></Array></mxGeometry></mxCell>
+
+        <mxCell id="e20" edge="1" parent="1" source="pc_start" target="pc_cond"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e21" value="Да" edge="1" parent="1" source="pc_cond" target="pc_do"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="pc_do" target="pc_end"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e23" value="Нет" edge="1" parent="1" source="pc_cond" target="pc_end"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="580" y="1358" /><mxPoint x="580" y="1468" /><mxPoint x="410" y="1468" /></Array></mxGeometry></mxCell>
+
+        <mxCell id="e24" edge="1" parent="1" source="wf_start" target="wf_open"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="wf_open" target="wf_null"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e26" value="Да" edge="1" parent="1" source="wf_null" target="wf_ret0"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e27" value="Нет" edge="1" parent="1" source="wf_null" target="wf_write"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e28" edge="1" parent="1" source="wf_write" target="wf_ret1"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
